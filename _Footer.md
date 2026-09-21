@@ -1,1 +1,1 @@
-Generated from the canonical Markdown in the DataAmp repository. Do not edit the Wiki directly; submit repository changes instead.
+Architecture and feature documentation generated from the canonical DataAmp repository. Direct Wiki edits are overwritten.

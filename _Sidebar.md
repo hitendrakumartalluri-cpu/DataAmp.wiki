@@ -1,13 +1,22 @@
-## DataAmp
+## AMP Product
 
 - [Home](Home)
-- [Project status](Project-Status)
-- [Roadmap](Roadmap)
 - [Product vision](Product-Vision)
-- [Architecture](Architecture)
+- [Current vs complete product](Product-Capability-Map)
 - [Feature tracker](Feature-Tracker)
-- [Decision matrix](Decision-Matrix)
 - [Glossary](Glossary)
+
+## Architecture
+
+- [Architecture overview](Architecture)
+- [Backend authority](Backend-Authority)
+- [Catalogue sharding](Catalogue-Sharding)
+- [Change capture](Change-Capture)
+- [Gateway response policy](Gateway-Response-Policy)
+- [HCP REST compatibility](HCP-REST-Compatibility)
+- [S3 compatibility](S3-Compatibility)
+- [Security architecture](Security-Architecture)
+- [Open decision matrix](Decision-Matrix)
 
 ## Architecture decisions
 
@@ -21,10 +30,3 @@
 - [ADR-0008: Change capture](ADR-0008-change-capture)
 - [ADR-0009: Repository governance](ADR-0009-repository-governance)
 - [ADR-0010: Beta 5 authentication](ADR-0010-beta5-authentication-boundary)
-
-## Validation and lab
-
-- [Baseline validation](Baseline-Validation)
-- [Lab overview](Lab)
-- [WSL2 setup](Lab-Setup-WSL2)
-- [Acceptance plan](Lab-Acceptance-Plan)
