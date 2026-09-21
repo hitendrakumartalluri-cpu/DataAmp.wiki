@@ -13,9 +13,10 @@ Use it to understand:
 
 1. [Product Vision](Product-Vision)
 2. [Current vs Complete Product](Product-Capability-Map)
-3. [Architecture](Architecture)
-4. [Feature Tracker](Feature-Tracker)
-5. [Architecture Decisions](ADR-0001-catalogue-boundary)
+3. [Module Overview](Modules)
+4. [Architecture](Architecture)
+5. [Feature Tracker](Feature-Tracker)
+6. [Architecture Decisions](ADR-0001-catalogue-boundary)
 
 ## Documentation boundary
 

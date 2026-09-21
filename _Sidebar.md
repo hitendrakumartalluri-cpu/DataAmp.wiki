@@ -6,6 +6,19 @@
 - [Feature tracker](Feature-Tracker)
 - [Glossary](Glossary)
 
+## Modules
+
+- [Module overview](Modules)
+- [Gateway](Module-Gateway)
+- [Managed objects and annotations](Module-Managed-Objects)
+- [Catalogue](Module-Catalogue)
+- [Change capture](Module-Change-Capture)
+- [Migration and hydration](Module-Migration)
+- [Indexing and Apache Hop](Module-Indexing-Hop)
+- [Search, analytics and AI](Module-Search-AI)
+- [Governance and compliance](Module-Governance)
+- [Platform operations](Module-Platform-Operations)
+
 ## Architecture
 
 - [Architecture overview](Architecture)
