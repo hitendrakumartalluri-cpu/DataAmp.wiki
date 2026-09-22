@@ -22,6 +22,7 @@
 ## Architecture
 
 - [Architecture overview](Architecture)
+- [Validation model](Validation-Model)
 - [Backend authority](Backend-Authority)
 - [Catalogue sharding](Catalogue-Sharding)
 - [Change capture](Change-Capture)

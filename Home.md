@@ -15,8 +15,9 @@ Use it to understand:
 2. [Current vs Complete Product](Product-Capability-Map)
 3. [Module Overview](Modules)
 4. [Architecture](Architecture)
-5. [Feature Tracker](Feature-Tracker)
-6. [Architecture Decisions](ADR-0001-catalogue-boundary)
+5. [Validation Model](Validation-Model)
+6. [Feature Tracker](Feature-Tracker)
+7. [Architecture Decisions](ADR-0001-catalogue-boundary)
 
 ## Documentation boundary
 
