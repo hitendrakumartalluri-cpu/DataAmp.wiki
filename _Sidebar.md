@@ -14,6 +14,7 @@
 - [Catalogue](Module-Catalogue)
 - [Change capture](Module-Change-Capture)
 - [Migration and hydration](Module-Migration)
+- [Reconciliation](Module-Reconciliation)
 - [Indexing and Apache Hop](Module-Indexing-Hop)
 - [Search, analytics and AI](Module-Search-AI)
 - [Governance and compliance](Module-Governance)
