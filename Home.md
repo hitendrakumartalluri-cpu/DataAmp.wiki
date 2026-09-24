@@ -4,7 +4,7 @@ This Wiki is the product and architecture guide for AMP.
 
 Use it to understand:
 
-- what AMP contains in the current Beta 5 implementation;
+- what AMP contains in the connector/indexing implementation;
 - how the platform is architected;
 - which boundaries and design decisions are locked;
 - what capabilities are planned for the complete enterprise product.
